@@ -1,0 +1,82 @@
+{
+  "packages": [
+    {
+      "id": "1",
+      "title": "Maldives Paradise",
+      "description": "Crystal clear waters and luxury overwater villas.",
+      "price": 1200,
+      "image": "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=400&q=80",
+      "duration": "5 Days / 4 Nights"
+    },
+    {
+      "id": "2",
+      "title": "Swiss Alps Adventure",
+      "description": "Experience the majestic mountains and ski resorts.",
+      "price": 1500,
+      "image": "https://images.unsplash.com/photo-1531310197839-ccf54634509e?auto=format&fit=crop&w=400&q=80",
+      "duration": "7 Days / 6 Nights"
+    },
+    {
+      "id": "3",
+      "title": "Bali Cultural Tour",
+      "description": "Explore ancient temples and lush rice terraces.",
+      "price": 800,
+      "image": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=400&q=80",
+      "duration": "6 Days / 5 Nights"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "1",
+      "packageId": 1,
+      "userName": "John Doe",
+      "email": "john@example.com",
+      "status": "Confirmed"
+    },
+    {
+      "id": "1772023781801",
+      "fullName": "gagan m",
+      "email": "gaganm160703@gmail.com",
+      "destination": "Bali",
+      "travelDate": "2026-03-21",
+      "guests": 3,
+      "status": "Pending"
+    },
+    {
+      "id": "1772023797688",
+      "fullName": "gagan q",
+      "email": "gaganstorage2@gmail.com",
+      "destination": "Swiss Alps",
+      "travelDate": "2026-03-28",
+      "guests": 5,
+      "status": "Pending"
+    },
+    {
+      "id": "1772025301522",
+      "fullName": "gagan q",
+      "email": "dodixav385@ofacer.com",
+      "destination": "Swiss Alps",
+      "travelDate": "2026-03-14",
+      "guests": 6,
+      "status": "Pending"
+    },
+    {
+      "id": "1772025330524",
+      "fullName": "gagan wqwq",
+      "email": "gaganstorage1@gmail.com",
+      "destination": "Maldives",
+      "travelDate": "2026-04-11",
+      "guests": 7,
+      "status": "Pending"
+    },
+    {
+      "id": 1772028240726,
+      "fullName": "gagan q",
+      "email": "dodixav385@ofacer.com",
+      "destination": "Swiss Alps",
+      "travelDate": "2026-04-11",
+      "guests": 1,
+      "status": "Pending"
+    }
+  ]
+}
