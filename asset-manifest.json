@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/travel-booking-platform/static/css/main.1c1f88ed.css",
+    "main.js": "/travel-booking-platform/static/js/main.fab879f7.js",
+    "service-worker.js": "/travel-booking-platform/service-worker.js",
+    "index.html": "/travel-booking-platform/index.html",
+    "main.1c1f88ed.css.map": "/travel-booking-platform/static/css/main.1c1f88ed.css.map",
+    "main.fab879f7.js.map": "/travel-booking-platform/static/js/main.fab879f7.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1c1f88ed.css",
+    "static/js/main.fab879f7.js"
+  ]
+}
